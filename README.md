@@ -10,7 +10,7 @@ I have 3+ years building full-stack systems that serve **2M+ requests/day** at *
 * 🤖 LLM features in shipped products: multi-provider routing, failover, SSE streaming, and structured output
 * 🧩 Full-stack ownership: frontend, APIs, data models, CI/CD, and deploys
 * 🧠 Strong in distributed systems, computer networks (TCP/IP, BGP/OSPF), system design, and algorithms
-* 🔥 **LeetCode 50 Days Badge 2026**, with every solution published automatically to [AlgoChronicle](https://www.algochronicle.com/)
+* 🔥 **LeetCode 100 Days Badge 2026**, with every solution published automatically to [AlgoChronicle](https://www.algochronicle.com/)
 * 🏅 Athletics background that shaped my discipline, consistency, and team-first mindset
 
 ## 🔗 Connect With Me
